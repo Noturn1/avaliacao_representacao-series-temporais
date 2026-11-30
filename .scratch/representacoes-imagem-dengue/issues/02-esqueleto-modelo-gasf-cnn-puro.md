@@ -24,3 +24,7 @@ O esqueleto andante que fecha o pipeline ponta-a-ponta para uma única Célula `
 ## Blocked by
 
 - `01-pipeline-de-dados.md`
+
+## Comments
+
+**30/11/2026** — O Codificador GASF já existe (`src/dengue/encoders/gramian.py`, trecho 15 dias → `[64,64,4]`, sem reescala por trecho para preservar amplitude). Esta issue fica com Backbone, Cabeça CNN puro, treino e persistência; a geometria da amostra (sub-janelas ou não) precisa ser fechada antes — ver CONTEXT.md, "Resolved ambiguities".
