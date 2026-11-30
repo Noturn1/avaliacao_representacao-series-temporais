@@ -10,6 +10,8 @@ requires-python = ">=3.11"
 dependencies = [
     "numpy",
     "pandas",
+    "scipy",
+    "PyWavelets",
 ]
 
 [project.optional-dependencies]
