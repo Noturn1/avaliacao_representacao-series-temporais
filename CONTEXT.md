@@ -52,4 +52,4 @@ _Avoid_: experimento, run
 
 ## Resolved ambiguities
 
-- **Contiguidade da série** (resolvido em 22/06/2026, confirmado com o orientador): a base completa é **diária, contígua e sem dados faltantes**, e **possui coluna de tempo** — ao contrário da amostra (`data/AmostraDados.csv`), que não tem. Consequência de projeto: o `SeriesLoader` deve **ler a coluna de data** e validar que dias consecutivos diferem por exatamente 1 dia (defesa em profundidade, não mais uma suposição sobre a ordem das linhas); um vão detectado deve falhar alto, não silenciosamente.
+- **Contiguidade da série** (revisado em 30/11/2026 — o registro de 22/06 dizia que a base teria coluna de data, o que não se confirmou): a base completa (`data/Dados 2007-2024.csv`) é **diária e contígua, mas não tem coluna de data**. Cada linha é um dia, em ordem, a partir de 01/01/2007 (6.575 linhas = 01/01/2007 a 31/12/2024). O `SeriesLoader` reconstrói o índice diário a partir dessa data de início e, como a contiguidade não pode ser verificada, a defesa em profundidade passa a ser nos valores: célula vazia ou não numérica falha alto, não silenciosamente.
