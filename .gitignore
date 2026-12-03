@@ -18,6 +18,9 @@ env/
 .coverage
 htmlcov/
 
+# Saídas geradas (figuras, resultados)
+outputs/
+
 # macOS
 .DS_Store
 
